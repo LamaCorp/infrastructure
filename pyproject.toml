@@ -12,7 +12,7 @@ dependencies = [
     "jmespath==1.1.0",
     "pre-commit==4.7.0",
     "ruff==0.17.6",
-    "xmltodict==1.0.4",
+    "xmltodict==1.0.6",
     "yamllint==1.38.0",
 ]
 
