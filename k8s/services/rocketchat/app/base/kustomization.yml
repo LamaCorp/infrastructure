@@ -14,4 +14,4 @@ resources:
 
 images:
   - name: registry.rocket.chat/rocketchat/rocket.chat
-    newTag: 8.9.0@sha256:295f7b2c38fc3542024dc404f887eb2e13276b66e5854d31d86bcd069f6ce6dc
+    newTag: 9.1.0@sha256:213e80ff6a85099564716b849568d0cb6471f0bb96a75d24e739147f535c7512
