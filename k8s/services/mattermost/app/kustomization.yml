@@ -34,4 +34,4 @@ configMapGenerator:
 
 images:
   - name: docker.io/mattermost/mattermost-team-edition
-    newTag: 10.12.4@sha256:7f05eb3b66214037d150b76550c4b81acde902006092b791fb7c3fb3e1d549bd
+    newTag: 12.2.0@sha256:31c59ad67b388d3e215cc1c19bec30ea6d71e28e429b3fbb8aec49455128103a
