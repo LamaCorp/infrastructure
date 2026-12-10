@@ -68,4 +68,4 @@ images:
   - name: ghcr.io/mastodon/mastodon
     newTag: v4.7.7@sha256:1571ab45ca63a7a8c38df6fa9e1d673698d11c42e77e382e024bc420cf04b907
   - name: ghcr.io/mastodon/mastodon-streaming
-    newTag: v4.7.7@sha256:ecc60beb029739e17c32bbaffe9d5504791f96c2b272c95d4db6108aa13d1a81
+    newTag: v5.0.1@sha256:4ee8f1712231d2d84a720684d5656c4e536e18283fcfc4c775d5c17ac26a5bd5
