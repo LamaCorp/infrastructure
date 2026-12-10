@@ -66,6 +66,6 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/mastodon/mastodon
-    newTag: v4.7.7@sha256:1571ab45ca63a7a8c38df6fa9e1d673698d11c42e77e382e024bc420cf04b907
+    newTag: v5.0.1@sha256:2e0ed71321396391fe80e64d82aac38e83ab731a5c2408d8465c1bde5f2f0119
   - name: ghcr.io/mastodon/mastodon-streaming
     newTag: v4.7.7@sha256:ecc60beb029739e17c32bbaffe9d5504791f96c2b272c95d4db6108aa13d1a81
