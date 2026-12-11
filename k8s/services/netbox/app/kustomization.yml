@@ -25,4 +25,4 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/netbox-community/netbox
-    newTag: v4.7.6@sha256:3e315db3ce2ad16def89aabcd1a7cad75d17d36b91d502b18633ee616c355477
+    newTag: v4.7.7@sha256:7d19f1abc91d3819b110b387a6610614274d90bfa106ef33c9f30ec46e52bb43
