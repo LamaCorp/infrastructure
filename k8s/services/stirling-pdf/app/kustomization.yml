@@ -48,4 +48,4 @@ configMapGenerator:
 
 images:
   - name: docker.io/stirlingtools/stirling-pdf
-    newTag: 3.5.0-fat@sha256:a1e32cc644f03969997f3396089e63131ac8ac3bb15ad8c559047d39f996d91a
+    newTag: 3.6.2-fat@sha256:5d3febbf1815231e46be42230723b68013cc4d95c7862aece6d686ecc1380704
