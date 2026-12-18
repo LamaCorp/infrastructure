@@ -13,4 +13,4 @@ resources:
 
 images:
   - name: ghcr.io/atuinsh/atuin
-    newTag: 18.26.0@sha256:0128a6ea36b3d21d10f0fa4c831b57520461d03565ed7eab8a9558bb67877e0f
+    newTag: 18.29.0@sha256:b489e06ee1b0273856e93ee82ff27060b62ee85f986f28b5f46f1bf237b29e93
