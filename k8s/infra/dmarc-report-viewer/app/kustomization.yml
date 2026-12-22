@@ -21,4 +21,4 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/cry-inc/dmarc-report-viewer
-    newTag: 2.7.2@sha256:a017bf93731fb0cd79af54d1d9c29a15a19d2ce5846e5748c9f41e54fd01adad
+    newTag: 2.7.3@sha256:896617c464e5ac29927c406723f2f3cf23fb5b381ecb86df28525d8ee68b400e
