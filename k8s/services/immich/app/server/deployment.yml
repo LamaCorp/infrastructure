@@ -18,9 +18,6 @@ spec:
         - name: server
           image: ghcr.io/immich-app/immich-server
           imagePullPolicy: IfNotPresent
-          env:
-            - name: IMMICH_WORKERS_INCLUDE
-              value: "api"
           envFrom:
             - configMapRef:
                 name: immich-config-env
