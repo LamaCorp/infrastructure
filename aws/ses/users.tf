@@ -4,10 +4,6 @@ locals {
       k8s_cluster    = "k3s.fsn.as212024.net"
       k8s_namespaces = ["services-authentik"]
     }
-    lemmy = {
-      k8s_cluster    = "k3s.fsn.as212024.net"
-      k8s_namespaces = ["services-lemmy"]
-    }
     mastodon = {
       k8s_cluster    = "k3s.fsn.as212024.net"
       k8s_namespaces = ["services-mastodon"]

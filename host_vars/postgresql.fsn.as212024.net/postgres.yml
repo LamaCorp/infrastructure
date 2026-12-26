@@ -15,7 +15,6 @@ postgresql_users:
   grafana: {}
   hedgedoc: {}
   immich: {}
-  lemmy: {}
   lubelogger: {}
   mastodon: {}
   matrix_synapse: {}
@@ -35,7 +34,6 @@ postgresql_dbs:
   grafana: grafana
   hedgedoc: hedgedoc
   immich: immich
-  lemmy: lemmy
   lubelogger: lubelogger
   mailman: postgres
   mastodon: mastodon
