@@ -44,6 +44,8 @@ spec:
           volumeMounts:
             - name: data
               mountPath: /data
+            - name: cache
+              mountPath: /cache
             - name: postgres-creds
               mountPath: /postgres-creds
             - name: config
@@ -52,6 +54,9 @@ spec:
         - name: data
           persistentVolumeClaim:
             claimName: immich-data
+        - name: cache
+          persistentVolumeClaim:
+            claimName: immich-cache
         - name: postgres-creds
           secret:
             secretName: immich-postgres-credentials
