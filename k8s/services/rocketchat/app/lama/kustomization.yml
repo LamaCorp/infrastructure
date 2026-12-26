@@ -14,5 +14,5 @@ patches:
     patch: |-
       - op: replace
         path: /spec/listeners/0/hostname
-        value: chat-new.lama-corp.space
+        value: chat-new1.lama-corp.space
   - path: httproute.yml
