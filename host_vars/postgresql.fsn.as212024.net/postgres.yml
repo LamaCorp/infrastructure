@@ -8,6 +8,7 @@ postgresql_users:
   atuin: {}
   authentik: {}
   dawarich: {}
+  fluxer: {}
   gatus_devoups: {}
   gatus_phowork: {}
   gatus_prologin: {}
@@ -27,6 +28,7 @@ postgresql_dbs:
   atuin: atuin
   authentik: authentik
   dawarich: dawarich
+  fluxer: fluxer
   gatus_devoups: gatus_devoups
   gatus_phowork: gatus_phowork
   gatus_prologin: gatus_prologin

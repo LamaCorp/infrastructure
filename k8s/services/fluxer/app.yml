@@ -1,0 +1,92 @@
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: services-fluxer
+  labels:
+    app: services-fluxer
+spec:
+  project: services
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true
+    automated:
+      prune: true
+  destination:
+    name: k3s.fsn.as212024.net
+    namespace: services-fluxer
+  sources:
+    - repoURL: https://github.com/LamaCorp/infrastructure.git
+      targetRevision: HEAD
+      path: k8s/services/fluxer/extra
+    - repoURL: ghcr.io/fluxerapp/charts
+      chart: fluxer
+      targetRevision: 2026.1223.200053
+      helm:
+        releaseName: fluxer
+        valuesObject:
+          domain: chat-new.lama-corp.space
+
+          edge:
+            mode: proxy
+            trustedProxies: 127.0.0.1/32,::1/128,172.28.128.0/22,2001:67c:17fc:110::/60
+
+          ingress:
+            enabled: false
+          httpRoute:
+            enabled: true
+            parentRefs:
+              - group: gateway.networking.k8s.io
+                kind: ListenerSet
+                name: fluxer
+
+          voice:
+            mode: "off"
+
+          persistence:
+            existingClaim: fluxer-data
+
+          config:
+            FLUXER_POSTGRES_PREPARED_STATEMENTS: "false"
+            FLUXER_KV_MODE: standalone
+            FLUXER_KV_URL: redis://redis.fsn.as212024.net:6387/0
+            FLUXER_UPDATE_CHECK: "true"
+            FLUXER_STORAGE_BACKEND: filesystem
+
+            FLUXER_SSO_ENABLED: "true"
+            # FLUXER_SSO_ENFORCED: "true"
+            FLUXER_SSO_ISSUER: https://auth.lama-corp.space/application/o/fluxer/
+            FLUXER_SSO_CLIENT_ID_FILE: /secrets/oidc-creds/client_id
+            FLUXER_SSO_CLIENT_SECRET_FILE: /secrets/oidc-creds/client_secret
+            FLUXER_SSO_DISPLAY_NAME: Lama Corp. Connect
+
+            FLUXER_ADMIN_SSO_ISSUER: https://auth.lama-corp.space/application/o/fluxer-admin/
+            FLUXER_ADMIN_SSO_CLIENT_ID_FILE: /secrets/oidc-admin-creds/client_id
+            FLUXER_ADMIN_SSO_CLIENT_SECRET_FILE: /secrets/oidc-admin-creds/client_secret
+            FLUXER_ADMIN_SSO_ONLY: "true"
+            FLUXER_ADMIN_SSO_DISPLAY_NAME: "Lama Corp. Connect"
+
+            FLUXER_EMAIL_DELIVERY: "off"
+
+            FLUXER_VAPID_EMAIL: root@lama-corp.space
+
+            FLUXER_AGE_POLICY_ENABLED: "false"
+            FLUXER_APP_PRODUCT_NAME: Lama Corp. Chat
+            FLUXER_APP_STATUS_PAGE_URL: https://status.lama-corp.space
+            FLUXER_DELETION_GRACE_PERIOD_HOURS: 744 # 31 days
+
+          postgres:
+            extenalSecret: fluxer-postgres-credentials
+
+          extraVolumeMounts:
+            - name: oidc-creds
+              mountPath: /secrets/oidc-creds
+            - name: oidc-admin-creds
+              mountPath: /secrets/oidc-admin-creds
+          extraVolumes:
+            - name: oidc-creds
+              secret:
+                secretName: fluxer-oidc-credentials
+            - name: oidc-admin-creds
+              persistentVolumeClaim:
+                claimName: fluxer-oidc-admin-credentials

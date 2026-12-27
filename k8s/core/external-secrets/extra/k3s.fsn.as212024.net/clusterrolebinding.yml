@@ -64,6 +64,9 @@ subjects:
     namespace: services-external
     name: default
   - kind: ServiceAccount
+    namespace: services-fluxer
+    name: default
+  - kind: ServiceAccount
     namespace: services-gatus-devoups
     name: default
   - kind: ServiceAccount

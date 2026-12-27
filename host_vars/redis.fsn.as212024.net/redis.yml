@@ -17,5 +17,7 @@ redis_instances:
     port: 6385
   - name: immich
     port: 6386
+  - name: fluxer
+    port: 6387
   - name: mastodon
     port: 6388

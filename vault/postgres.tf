@@ -14,6 +14,9 @@ locals {
         "k3s.fsn.as212024.net_services-dawarich" = {
           postgres_role = "dawarich"
         }
+        "k3s.fsn.as212024.net_services-fluxer" = {
+          postgres_role = "fluxer"
+        }
         "k3s.fsn.as212024.net_services-gatus-devoups" = {
           postgres_role = "gatus_devoups"
         }
