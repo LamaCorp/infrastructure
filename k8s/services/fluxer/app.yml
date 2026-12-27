@@ -29,7 +29,7 @@ spec:
 
           edge:
             mode: proxy
-            trustedProxies: 127.0.0.1/32,::1/128,172.28.128.0/22,2001:67c:17fc:110::/60
+            trustedProxies: 2001:67c:17fc:110::/60
 
           ingress:
             enabled: false
