@@ -9,7 +9,6 @@ import sys
 from gpiozero import RotaryEncoder, Button
 import requests
 
-
 SNAPCAST_CLIENT_ID = "{{ snapcast_remote_client_id }}"
 SNAPCAST_HOST = "{{ snapcast_remote_host }}"
 SNAPCAST_PORT = int("{{ snapcast_remote_port | default(1780) }}")

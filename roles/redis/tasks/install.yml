@@ -1,12 +1,12 @@
 ---
-- name: Add Redis apt repo key
-  ansible.builtin.apt_key:
-    url: https://packages.redis.io/gpg
-
-- name: Add Redis repo
-  ansible.builtin.apt_repository:
-    repo: "deb  https://packages.redis.io/deb {{ ansible_distribution_release }} main"
-    update_cache: true
+- name: Install knot repository
+  ansible.builtin.deb822_repository:
+    name: redis
+    types: deb
+    uris: "https://packages/redis.io/deb"
+    suites: "{{ ansible_distribution_release }}"
+    components: main
+    signed_by: https://packages.redis.io/keys/deb
 
 - name: Install Redis
   ansible.builtin.apt:
