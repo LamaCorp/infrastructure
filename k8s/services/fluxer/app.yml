@@ -42,6 +42,7 @@ spec:
 
           voice:
             expose: loadBalancer
+            publicIP: 209.112.97.169
             service:
               annotations:
                 io.cilium/lb-ipam-ips: 209.112.97.169,2001:67c:17fc:130::30:881
