@@ -42,10 +42,10 @@ spec:
 
           voice:
             expose: loadBalancer
-            publicIP:
-            annotations:
-              io.cilium/lb-ipam-ips: 209.112.97.169,2001:67c:17fc:130::30:881
-              external-dns.kubernetes.io/hostname: fluxer-voice.lama-corp.space
+            service:
+              annotations:
+                io.cilium/lb-ipam-ips: 209.112.97.169,2001:67c:17fc:130::30:881
+                external-dns.kubernetes.io/hostname: fluxer-voice.lama-corp.space
 
           persistence:
             existingClaim: fluxer-data
