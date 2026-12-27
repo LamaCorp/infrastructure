@@ -3,7 +3,7 @@
   ansible.builtin.deb822_repository:
     name: redis
     types: deb
-    uris: "https://packages/redis.io/deb"
+    uris: "https://packages.redis.io/deb"
     suites: "{{ ansible_distribution_release }}"
     components: main
     signed_by: https://packages.redis.io/keys/deb
