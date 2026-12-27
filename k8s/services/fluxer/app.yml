@@ -76,7 +76,7 @@ spec:
             FLUXER_DELETION_GRACE_PERIOD_HOURS: 744 # 31 days
 
           postgres:
-            extenalSecret: fluxer-postgres-credentials
+            externalSecret: fluxer-postgres-credentials
 
           extraVolumeMounts:
             - name: oidc-creds
