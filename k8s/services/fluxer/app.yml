@@ -88,5 +88,5 @@ spec:
               secret:
                 secretName: fluxer-oidc-credentials
             - name: oidc-admin-creds
-              persistentVolumeClaim:
-                claimName: fluxer-oidc-admin-credentials
+              secret:
+                secretName: fluxer-oidc-admin-credentials
