@@ -26,6 +26,8 @@ entries:
       redirect_uris:
         - url: https://chat-new.lama-corp.space/sso/callback
           matching_mode: strict
+      grant_types:
+        - authorization_code
 
       access_code_validity: minutes=1
       access_token_validity: minutes=5
@@ -101,6 +103,8 @@ entries:
       redirect_uris:
         - url: https://chat-new.lama-corp.space/admin/sso/callback
           matching_mode: strict
+      grant_types:
+        - authorization_code
 
       access_code_validity: minutes=1
       access_token_validity: minutes=5
