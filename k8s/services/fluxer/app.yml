@@ -21,7 +21,7 @@ spec:
       path: k8s/services/fluxer/extra
     - repoURL: ghcr.io/fluxerapp/charts
       chart: fluxer
-      targetRevision: 2026.1223.200053
+      targetRevision: 2026.1229.162338
       helm:
         releaseName: fluxer
         valuesObject:
