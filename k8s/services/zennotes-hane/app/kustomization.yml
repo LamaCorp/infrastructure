@@ -21,4 +21,4 @@ configMapGenerator:
 
 images:
   - name: docker.io/adibhanna/zennotes
-    newTag: 2.102.1@sha256:d92ec6428b54b42dea66153c69d373477df7cd557a14a90d45eba663e6557901
+    newTag: 2.103.0@sha256:019748aaefa4eb69575a75ef8b8961cbe724f0998432be91ba570a9d21d7cb21
