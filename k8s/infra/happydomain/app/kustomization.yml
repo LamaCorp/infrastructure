@@ -24,4 +24,4 @@ configMapGenerator:
 
 images:
   - name: docker.io/happydomain/happydomain
-    newTag: latest@sha256:d0bd26f00d20747b34f6bb942cb57dc48ad171880ae3f8c949c29b44c496d99e
+    newTag: latest@sha256:e71022e55bec0234e3bd2ea68e6d7efedff51f3330807f4bd3e8e52fba427118
